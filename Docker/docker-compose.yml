@@ -5,8 +5,8 @@ services:
     restart: always
     environment:
       POSTGRES_DB: food
-      POSTGRES_USER: dduartess
-      POSTGRES_PASSWORD: 123456789
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
     ports:
       - "5432:5432"
     volumes:
